@@ -132,7 +132,7 @@ Current AI models like ChatGPT, Claude, and Gemini often:
 
 ## 💬 Gemini-Powered Chatbot
 
-**Horus AI Assistant** is built using **Google Gemini Pro**:
+**Horus AI Assistant** is built using **Google Gemini**:
 
 * 💡 Provides cultural, accurate explanations
 * 🗣️ Responds to historical queries interactively
@@ -163,17 +163,16 @@ Current AI models like ChatGPT, Claude, and Gemini often:
 ## 🧩 Project Structure
 
 ```
-flask_project/
-├── app.py                  # Main Flask app
-├── class_labels.py         # Artifact labels
-├── last_model.keras        # Trained CNN model
-├── llm_utils.py            # Gemini API logic
-├── model_utils.py          # Image processing
+Horus_AI/
+├── app.py                 # Flask app: routes, classification, recommendations
+├── class_labels.py        # Artifact class names
+├── last_model_bgd.keras   # Trained CNN (Git LFS)
+├── llm_utils.py           # Gemini chat helper
+├── model_utils.py         # Image preprocessing helpers
+├── firstmodel_50_.py      # Training script (exported from Colab)
 ├── requirements.txt
-├── static/
-│   └── images/
-└── templates/
-    └── index.html, etc.
+├── static/                # CSS and images
+└── templates/             # HTML pages
 ```
 
 ---
@@ -182,8 +181,8 @@ flask_project/
 
 ```bash
 # Clone the repo
-git clone https://github.com/Nadercr7/Horus-AI-Depi
-cd flask_project
+git clone https://github.com/Amrozz1/Horus_AI
+cd Horus_AI
 
 # Set up environment
 python3 -m venv venv
@@ -196,7 +195,7 @@ pip install -r requirements.txt
 echo "GEMINI_API_KEY=your_api_key_here" > .env
 
 # Run the app
-flask run
+python app.py
 ```
 
 Visit: `http://127.0.0.1:5000`

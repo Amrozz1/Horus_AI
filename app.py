@@ -493,5 +493,5 @@ if __name__ == "__main__":
     else:
         print("Recommendation system ready.")
         
-    app.run(debug=True, port=5000)
+    app.run(debug=os.getenv("FLASK_DEBUG") == "1", port=5000)
 
