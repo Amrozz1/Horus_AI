@@ -1,0 +1,10 @@
+flask
+tensorflow
+keras
+numpy
+pillow
+pandas
+scikit-learn
+sentence-transformers
+google-generativeai
+python-dotenv
